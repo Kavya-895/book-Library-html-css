@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <title>T</title>
+     <script>
+        function fn1(){
+            document.getElementById("btn1").value;
+            alert("The Hobbit");
+        }
+        function fn2(){
+            document.getElementById("btn2").value;
+            alert("The Secret Garden");
+        }
+        var opacity=0;
+        var intervalId=0;
+        function fadeout1(){
+           intervalId= setInterval(hide1,100)
+        }
+        function hide1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity>0){
+                opacity=opacity-0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        function fadein1(){
+           intervalId= setInterval(show1,100)
+        }
+        function show1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity<1){
+                opacity=opacity+0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+
+        var opacity=0;
+        var intervalId=0;
+        function fadeout2(){
+           intervalId= setInterval(hide2,100)
+        }
+        function hide2(){
+            var img=document.getElementById("img2");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity>0){
+                opacity=opacity-0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        function fadein2(){
+           intervalId= setInterval(show2,100)
+        }
+        function show2(){
+            var img=document.getElementById("img2");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity<1){
+                opacity=opacity+0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+
+    </script>
+</head>
+<style>
+    .t {
+        float: left;
+        width: 20%;
+    }
+    .button {
+        background-color: aliceblue;
+        border-radius: 8px;
+    }
+    img {
+        width: 60%;
+    }
+    h1 {
+        color:darkmagenta;
+    }
+    h3 {
+        color:red;
+    }
+</style>
+<body background="n-lib.jpg">
+        <center><h1>List of T Books</h1></center>
+        <div class="t">
+            <h3>The Hobbit</h3>
+            <img src="the hobbit.jpg" height="300px" width="500px" id="img1">
+            <br>
+            <a href="https://dn721606.ca.archive.org/0/items/ultimatetolkiencollection/eBooks/The%20Hobbit.pdf">BOOK</a>
+            <br>
+            <button class="button" onclick="fadeout1()" id="btnadd">Fadeout</button>
+            <button class="button" onclick="fadein1()" id="btnstop">Fadein</button>
+            <br>
+            <a href="https://en.wikipedia.org/wiki/J._R._R._Tolkien">AUTHOR</a>
+            <br>
+        <button onclick="fn1()" id="btn1" class="button">Add to Cart</button>
+        </div>
+<div class="t">
+  <h3>The Secret Garden</h3>
+  <img src="the secret garden.jpg" height="300" weidth="500" id="img2">
+        <br>
+        <a href="https://e-school.kmutt.ac.th/elibrary/Upload/EBook/DSIL_Lib_E1312881550.pdf">BOOK</a>
+        <br>
+        <button class="button" onclick="fadeout2()" id="btnadd">Fadeout</button>
+        <button class="button" onclick="fadein2()" id="btnstop">Fadein</button>
+        <br>
+        <a href="https://en.wikipedia.org/wiki/Frances_Hodgson_Burnett">AUTHOR</a>
+        <br>
+        <button onclick="fn2()" id="btn2" class="button">Add to Cart</button>
+        </div>
+</body>
+</html>

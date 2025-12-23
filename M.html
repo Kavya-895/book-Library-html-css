@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  
+    <title>M</title>
+     <script>
+        function fn1(){
+            document.getElementById("btn1").value;
+            alert("Macbeth");
+        }
+        function fn2(){
+            document.getElementById("btn2").value;
+            alert("My soul to keep");
+        }
+        var opacity=0;
+        var intervalId=0;
+        function fadeout1(){
+           intervalId= setInterval(hide1,100)
+        }
+        function hide1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity>0){
+                opacity=opacity-0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        function fadein1(){
+           intervalId= setInterval(show1,100)
+        }
+        function show1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity<1){
+                opacity=opacity+0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+
+    </script>
+</head>
+<style>
+    .m {
+        float: left;
+        width: 20%;
+    }
+    .button {
+        background-color: aliceblue;
+        border-radius: 8px;
+    }
+    img {
+        width: 60%;
+    }
+    h1 {
+        color:darkmagenta;
+    }
+    h3 {
+        color:red;
+    }
+</style>
+<body background="lib-15.jpg">
+        <center><h1>List of M Books</h1></center>
+        <div class="m">
+            <h3>Macbeth</h3>
+        <img src="macbeth.jpg" height="300" weidth="500" id="img1">
+        <br>
+        <a href="osweatshakespeare.com/wp-content/uploads/2020/09/Mabeth-PDF.pdf">BOOK</a>
+        <br>
+        <button class="button" onclick="fadeout1()" id="btnadd">Fadeout</button>
+        <button class="button" onclick="fadein1()" id="btnstop">Fadein</button>
+        <br>
+        <a href="https://en.wikipedia.org/wiki/William_Shakespeare">AUTHOR</a>
+        <br>
+        <button onclick="fn1()" id="btn1" class="button">Add to Cart</button>
+        </div>
+</body>
+</html>

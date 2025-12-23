@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <title>Z</title>
+    <script>
+        function fn1(){
+            document.getElementById("btn1").value;
+            alert("Zorba the greek");
+        }
+        var opacity=0;
+        var intervalId=0;
+        function fadeout1(){
+           intervalId= setInterval(hide1,100)
+        }
+        function hide1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity>0){
+                opacity=opacity-0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        function fadein1(){
+           intervalId= setInterval(show1,100)
+        }
+        function show1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity<1){
+                opacity=opacity+0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+
+    </script>
+</head>
+<style>
+    .z {
+        float: left;
+        width: 20%;
+    }
+    .button {
+        background-color: aliceblue;
+        border-radius: 8px;
+    }
+    img {
+        width: 60%;
+    }
+    h1 {
+        color:darkmagenta;
+    }
+    h3 {
+        color:red;
+    }
+</style>
+<body background="lib-1.jpg">
+    <center><h1>List of Z Books</h1></center>
+        <div class="z">
+        <h3>Zobra the Greek</h3>
+        <img src="zorba the greek.jpeg" height="300px" width="500px" id="img1">
+        <br>
+        <a href="https://ia902802.us.archive.org/0/items/NikosKazantzakisZorbaTheGreek/Nikos-Kazantzakis-Zorba-the-Greek.pdf">BOOK</a>
+        <br>
+        <button class="button" onclick="fadeout1()" id="btnadd">Fadeout</button>
+        <button class="button" onclick="fadein1()" id="btnstop">Fadein</button>
+        <br>
+        <a href="https://en.wikipedia.org/wiki/Nikos_Kazantzakis">AUTHOR</a>
+        <br>
+       <button onclick="fn1()" id="btn1" class="button">Add to Cart</button>
+        </div> 
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>E</title>
+    <script>
+        function fn1(){
+            document.getElementById("btn1").value;
+            alert("emma");
+        }
+        function fn2(){
+            document.getElementById("btn2").value;
+            alert("enclave");
+        }
+        function fn3(){
+            document.getElementById("btn3").value;
+            alert("eyes like star");
+        }
+        var opacity=0;
+        var intervalId=0;
+        function fadeout1(){
+           intervalId= setInterval(hide1,100)
+        }
+        function hide1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity>0){
+                opacity=opacity-0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        function fadein1(){
+           intervalId= setInterval(show1,100)
+        }
+        function show1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity<1){
+                opacity=opacity+0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        var opacity=0;
+        var intervalId=0;
+        function fadeout2(){
+           intervalId= setInterval(hide2,100)
+        }
+        function hide2(){
+            var img=document.getElementById("img2");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity>0){
+                opacity=opacity-0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        function fadein2(){
+           intervalId= setInterval(show2,100)
+        }
+        function show2(){
+            var img=document.getElementById("img2");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity<1){
+                opacity=opacity+0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        var opacity=0;
+        var intervalId=0;
+        function fadeout3(){
+           intervalId= setInterval(hide3,100)
+        }
+        function hide3(){
+            var img=document.getElementById("img3");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity>0){
+                opacity=opacity-0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        function fadein3(){
+           intervalId= setInterval(show3,100)
+        }
+        function show3(){
+            var img=document.getElementById("img3");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity<1){
+                opacity=opacity+0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+    </script>
+</head>
+    <style>
+        .e {  
+            float: left;
+            width: 20%;
+        }
+        .button {
+            background-color: aliceblue;
+            border-radius: 8px;
+        }
+        img {
+            width: 60%;
+        }
+        h1 {
+            color:darkmagenta;
+        }
+        h3 {
+            color:red;
+        }
+    </style>
+    <body background="k-lib.jpg">
+            <center><h1>List of E Books</h1></center>
+            <div class="e">
+            <h3>Emma</h3>
+            <img src="Emma.jpeg" height="300" weidth="500" id="img1">
+            <br>
+            <a href="https://archive.org/details/EmmaJaneAusten_753/page/n11/mode/2up">BOOK</a>
+            <br>
+            <button class="button" onclick="fadeout1()" id="btnadd">Fadeout</button>
+            <button class="button" onclick="fadein1()" id="btnstop">Fadein</button>
+            <br>
+            <a href="https://en.wikipedia.org/wiki/Jane_Austen">AUTHOR</a>
+            <br>
+            <button onclick="fn1()" id="btn1" class="button">Add to Cart</button></div>
+    <div class="e">
+      <h3>Enclave</h3>
+      <img src="enclave.jpg" height="300" weidth="500" id="img2">
+            <br>
+            <a href="https://cdn.bookey.app/files/pdf/book/en/enclave.pdf">BOOK</a>
+            <br>
+            <a href="https://en.wikipedia.org/wiki/Ann_Aguirre">AUTHOR</a>
+            <br>
+            <button class="button" onclick="fadeout2()" id="btnadd">Fadeout</button>
+            <button class="button" onclick="fadein2()" id="btnstop">Fadein</button>
+            <br>
+            <button onclick="fn2()" id="btn2" class="button">Add to Cart</button></div>
+    <div class="e">
+        <h3>Eyes Like Star</h3>
+        <img src="eyes like star.jpg" height="300" weidth="500" id="img3">
+            <br>
+            <a href="https://www.scribd.com/document/358808997/Eyes-like-stars-lisa-mantchev-pdf-pdf">BOOK</a>
+            <br>
+            <button class="button" onclick="fadeout3()" id="btnadd">Fadeout</button>
+            <button class="button" onclick="fadein3()" id="btnstop">Fadein</button>
+            <br>
+            <a href="https://en.wikipedia.org/wiki/Lisa_Mantchev">AUTHOR</a>
+            <br>
+            <button onclick="fn3()" id="btn3" class="button">Add to Cart</button></div>
+</body>
+</html>

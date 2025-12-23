@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>B</title>
+    <script>
+        function fn1(){
+            document.getElementById("btn1").value;
+            alert("Brave New World");
+        }
+        function fn2(){
+            document.getElementById("btn2").value;
+            alert("band of brothers");
+        }
+        function fn3(){
+            document.getElementById("btn3").value;
+            alert("battle cry");
+        }
+        var opacity=0;
+        var intervalId=0;
+        function fadeout1(){
+           intervalId= setInterval(hide1,100)
+        }
+        function hide1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity>0){
+                opacity=opacity-0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        function fadein1(){
+           intervalId= setInterval(show1,100)
+        }
+        function show1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity<1){
+                opacity=opacity+0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        var opacity=0;
+        var intervalId=0;
+        function fadeout2(){
+           intervalId= setInterval(hide2,100)
+        }
+        function hide2(){
+            var img=document.getElementById("img2");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity>0){
+                opacity=opacity-0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        function fadein2(){
+           intervalId= setInterval(show2,100)
+        }
+        function show2(){
+            var img=document.getElementById("img2");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity<1){
+                opacity=opacity+0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        var opacity=0;
+        var intervalId=0;
+        function fadeout3(){
+           intervalId= setInterval(hide3,100)
+        }
+        function hide3(){
+            var img=document.getElementById("img3");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity>0){
+                opacity=opacity-0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        function fadein3(){
+           intervalId= setInterval(show3,100)
+        }
+        function show3(){
+            var img=document.getElementById("img3");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity<1){
+                opacity=opacity+0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+    </script>
+</head>
+<style>
+    .b {
+        float: left;
+        width: 20%;
+    }
+    .button {
+        background-color: aliceblue;
+        border-radius: 8px;
+    }
+    img {
+        width: 60%;
+    }
+    h1 {
+        color:darkmagenta;
+    }
+    h3 {
+        color:red;
+    }
+</style>
+<body background="g-lib.jpg">
+    <center><h1>List of B Books</h1></center>
+    <div class="b">
+        <h3>Brave New World</h3>
+    <img src="brave-new-world.jpg" height="300" weidth="500" id="img1">
+    <br>
+    <a href="https://www.huxley.net/bnw.pdf">BOOK</a>
+    <br>
+    <button class="button" onclick="fadeout1()" id="btnadd">Fadeout</button>
+    <button class="button" onclick="fadein1()" id="btnstop">Fadein</button>
+    <br>
+    <a href="https://en.wikipedia.org/wiki/Aldous_Huxley">AUTHOR</a>
+    <br>
+    <button onclick="fn1()" id="btn1" class="button">Add to Cart</button></div>
+<div class="b">
+<h3> Band of Brothers</h3>
+<img src="band of brothers.jpg" height="300" weidth="500" id="img2">
+    <br>
+    <a href="https://cdn.preterhuman.net/texts/literature/general/Ambrose_Stephen/Ambrose,%20Stephen%20-%20Band.of.Brothers.pdf">BOOK</a>
+    <br>
+    <button class="button" onclick="fadeout2()" id="btnadd">Fadeout</button>
+    <button class="button" onclick="fadein2()" id="btnstop">Fadein</button>
+    <br>
+    <a href="https://en.wikipedia.org/wiki/Stephen_E._Ambrose">AUTHOR</a>
+    <br>
+    <button onclick="fn2()" id="btn2" class="button">Add to Cart</button></div>
+<div class="b">
+<h3>Battle Cry</h3>
+<img src="battle cry.jpg" height="300" weidth="500" id="img3">
+    <br>
+    <a href="https://www.yumpu.com/en/document/read/65870293/full-book-pdf-download-battle-cry-waging-and-winning-the-war-within-by-jason-wilson">BOOK</a>
+    <br>
+    <button class="button" onclick="fadeout3()" id="btnadd">Fadeout</button>
+    <button class="button" onclick="fadein3()" id="btnstop">Fadein</button>
+    <br>
+    <a href="https://en.wikipedia.org/wiki/Leon_Uris">AUTHOR</a>
+    <br>
+    <button onclick="fn3()" id="btn3" class="button">Add to Cart</button></div>
+</body>
+</html>
+    

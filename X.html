@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>X</title>
+     <script>
+        function fn1(){
+            document.getElementById("btn1").value;
+            alert("xenogenesis");
+        }
+        var opacity=0;
+        var intervalId=0;
+        function fadeout1(){
+           intervalId= setInterval(hide1,100)
+        }
+        function hide1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity>0){
+                opacity=opacity-0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        function fadein1(){
+           intervalId= setInterval(show1,100)
+        }
+        function show1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity<1){
+                opacity=opacity+0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+
+    </script>
+</head>
+<style>
+    .x {
+        float: left;
+        width: 20%;
+    }
+    .button {
+        background-color: aliceblue;
+        border-radius: 8px;
+    }
+    img {
+        width: 60%;
+    }
+    h1 {
+        color:darkmagenta;
+    }
+    h3 {
+        color:red;
+    }
+</style>
+<body background="t-lib.jpg">
+    <center><h1>List of X Books</h1></center>
+        <div class="x">
+        <h3>Xenogenesis</h3>
+        <img src="xenogenesis.jpeg" height="300px" width="500px" id="img1">
+        <br>
+        <a href="https://www.enotes.com/topics/xenogenesis/in-depth">BOOK</a>
+        <br>
+        <button class="button" onclick="fadeout1()" id="btnadd">Fadeout</button>
+        <button class="button" onclick="fadein1()" id="btnstop">Fadein</button>
+        <br>
+        <a href="https://en.wikipedia.org/wiki/Octavia_E._Butler">AUTHOR</a>
+        <br>  
+       <button onclick="fn1()" id="btn1" class="button">Add to Cart</button>
+        </div> 
+</body>
+</html>

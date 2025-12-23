@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <title>N</title>
+     <script>
+        function fn1(){
+            document.getElementById("btn1").value;
+            alert("Never let me go");
+        }
+        function fn2(){
+            document.getElementById("btn2").value;
+            alert("Number the Stars");
+        }
+        var opacity=0;
+        var intervalId=0;
+        function fadeout1(){
+           intervalId= setInterval(hide1,100)
+        }
+        function hide1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity>0){
+                opacity=opacity-0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        function fadein1(){
+           intervalId= setInterval(show1,100)
+        }
+        function show1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity<1){
+                opacity=opacity+0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+    </script>
+</head>
+<style>
+    .n {
+        float: left;
+        width: 20%;
+    }
+    .button {
+        background-color: aliceblue;
+        border-radius: 8px;
+    }
+    img {
+        width: 60%;
+    }
+    h1 {
+        color:darkmagenta;
+    }
+    h3 {
+        color:red;
+    }
+</style>
+<body background="lib-16.jpg">
+        <center><h1>List of N Books</h1></center>
+        <div class="n">
+            <h3>Never Let me go</h3>
+        <img src="never let me go.jpg" height="300" weidth="500" id="img1">
+        <br>
+        <a href="https://onpdf.org/wp-content/uploads/2024/02/Never-Let-Me-Go-PDF-by-Kazuo-Ishiguro.pdf">BOOK</a>
+        <br>
+        <button class="button" onclick="fadeout1()" id="btnadd">Fadeout</button>
+        <button class="button" onclick="fadein1()" id="btnstop">Fadein</button>
+        <br>
+        <a href="https://en.wikipedia.org/wiki/Kazuo_Ishiguro">AUTHOR</a>
+        <br>
+       <button onclick="fn1()" id="btn1" class="button">Add to Cart</button>
+        </div>
+</body>
+</html>

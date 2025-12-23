@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>P</title>
+     <script>
+        function fn1(){
+            document.getElementById("btn1").value;
+            alert("Paradise lost");
+        }
+        function fn2(){
+            document.getElementById("btn2").value;
+            alert("Poison study");
+        }
+        var opacity=0;
+        var intervalId=0;
+        function fadeout1(){
+           intervalId= setInterval(hide1,100)
+        }
+        function hide1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity>0){
+                opacity=opacity-0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        function fadein1(){
+           intervalId= setInterval(show1,100)
+        }
+        function show1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity<1){
+                opacity=opacity+0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+
+        var opacity=0;
+        var intervalId=0;
+        function fadeout2(){
+           intervalId= setInterval(hide2,100)
+        }
+        function hide2(){
+            var img=document.getElementById("img2");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity>0){
+                opacity=opacity-0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        function fadein2(){
+           intervalId= setInterval(show2,100)
+        }
+        function show2(){
+            var img=document.getElementById("img2");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity<1){
+                opacity=opacity+0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+
+    </script>
+</head>
+<style>
+    .p {
+        float: left;
+        width: 20%;
+    }
+    .button {
+        background-color: aliceblue;
+        border-radius: 8px;
+    }
+    img {
+        width: 60%;
+    }
+    h1 {
+        color:darkmagenta;
+    }
+    h3 {
+        color:red;
+    }
+</style>
+<body background="lib-18.jpg">
+        <center><h1>List of P Books</h1></center>
+        <div class="p">
+            <h3>Paradise Lost</h3>
+        <img src="paradise-lost.jpg" height="300" weidth="500" id="img1">
+        <br>
+        <a href="https://commons.wikimedia.org/wiki/File:Milton_-_Paradise_Lost,_1699.pdf">BOOK</a>
+        <br>
+        <button class="button" onclick="fadeout1()" id="btnadd">Fadeout</button>
+        <button class="button" onclick="fadein1()" id="btnstop">Fadein</button>
+        <br>
+        <a href="https://en.wikipedia.org/wiki/John_Milton">AUTHOR</a>
+        <br>
+        <button onclick="fn1()" id="btn1" class="button">Add to Cart</button>
+        </div>
+<div class="p">
+  <h3>Poison Study</h3>
+  <img src="poison study.jpg" height="300" weidth="500" id="img2">
+        <br>
+        <a href="https://kara.reviews/poison-study/">BOOK</a>
+        <br>
+        <button class="button" onclick="fadeout2()" id="btnadd">Fadeout</button>
+        <button class="button" onclick="fadein2()" id="btnstop">Fadein</button>
+        <br>
+        <a href="https://en.wikipedia.org/wiki/Maria_V._Snyder">AUTHOR</a>
+        <br>
+        <button onclick="fn2()" id="btn2" class="button">Add to Cart</button>
+        </div>
+</body>
+</html>

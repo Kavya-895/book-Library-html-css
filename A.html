@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>A</title>
+    <script>
+        function fn1(){
+            document.getElementById("btn1").value;
+            alert("A Tail of Two Cities");
+        }
+        function fn2(){
+            document.getElementById("btn2").value;
+            alert("A Bollywood affair");
+        }
+        function fn3(){
+            document.getElementById("btn3").value;
+            alert("A Change of Hearts");
+        }
+
+        var opacity=0;
+        var intervalId=0;
+        function fadeout1(){
+           intervalId= setInterval(hide1,100)
+        }
+        function hide1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity>0){
+                opacity=opacity-0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        function fadein1(){
+           intervalId= setInterval(show1,100)
+        }
+        function show1(){
+            var img=document.getElementById("img1");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity<1){
+                opacity=opacity+0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        var opacity=0;
+        var intervalId=0;
+        function fadeout2(){
+           intervalId= setInterval(hide2,100)
+        }
+        function hide2(){
+            var img=document.getElementById("img2");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity>0){
+                opacity=opacity-0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        function fadein2(){
+           intervalId= setInterval(show2,100)
+        }
+        function show2(){
+            var img=document.getElementById("img2");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity<1){
+                opacity=opacity+0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        var opacity=0;
+        var intervalId=0;
+        function fadeout3(){
+           intervalId= setInterval(hide3,100)
+        }
+        function hide3(){
+            var img=document.getElementById("img3");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity>0){
+                opacity=opacity-0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+        function fadein3(){
+           intervalId= setInterval(show3,100)
+        }
+        function show3(){
+            var img=document.getElementById("img3");
+            opacity=Number(window.getComputedStyle(img).getPropertyValue("opacity"));
+            if(opacity<1){
+                opacity=opacity+0.1;
+                img.style.opacity=opacity;
+            }
+            else{
+                clearInterval(intervalId);
+            }
+        }
+    </script>
+</head>
+<style>
+    .a {
+        float: left;
+        width: 20%;
+    }
+    .button {
+        background-color: aliceblue;
+        border-radius: 8px;
+    }
+    img {
+        width: 60%;
+    }
+    h1 {
+        color:darkmagenta;
+    }
+    h3 {
+        color:red;
+    }
+</style>
+<body background="a-lib.jpg">
+        <center><h1>List of A Books</h1></center>
+        <div class="a">
+            <h3>A Tail Of Two Cities</h3>
+        <img src="A Tail Of Two Cities.jpeg" height="300" weidth="500" id="img1">
+        <br>
+        <a href="https://www.gutenberg.org/files/98/old/2city12p.pdf">BOOK</a>
+        <br>
+        <button class="button" onclick="fadeout1()" id="btnadd">Fadeout</button>
+        <button class="button" onclick="fadein1()" id="btnstop">Fadein</button>
+        <br>
+        <a href="https://en.wikipedia.org/wiki/Charles_Dickens">AUTHOR</a>
+        <br>
+        <button onclick="fn1()" id="btn1" class="button">Add to Cart</button></div>
+<div class="a">
+  <h3>A Bollywood Affair</h3>
+  <img src="A bollywood affair.jpg" height="300" weidth="500" id="img2">
+        <br>
+        <a href="https://bookshelffantasies.com/2019/02/11/book-review-a-bollywood-affair-by-sonali-dev/">BOOK</a>
+        <br>
+        <button class="button" onclick="fadeout2()" id="btnadd">Fadeout</button>
+        <button class="button" onclick="fadein2()" id="btnstop">Fadein</button>
+        <br>
+        <a href="https://en.wikipedia.org/wiki/Sonali_Dev">AUTHOR</a>
+        <br>
+        <button onclick="fn2()" id="btn2" class="button">Add to Cart</button></div>
+<div class="a">
+    <h3>A Change Of Heart</h3>
+    <img src="A Change of Heart.jpg" height="300" weidth="500" id="img3">
+        <br>
+        <a href="https://www.lifeofafemalebibliophile.com/book-review-a-change-of-heart-by-sonali-dev/#:~:text=A%20Change%20of%20Heart%20follows,donor%20recipient%20of%20Jen's%20heart.">BOOK</a>
+        <br>
+        <button class="button" onclick="fadeout3()" id="btnadd">Fadeout</button>
+        <button class="button" onclick="fadein3()" id="btnstop">Fadein</button>
+        <br>
+        <a href="https://en.wikipedia.org/wiki/Sonali_Dev">AUTHOR</a>
+        <br>
+        <button onclick="fn3()" id="btn3" class="button">Add to Cart</button>
+        </div>
+ 
+</body>
+</html>
